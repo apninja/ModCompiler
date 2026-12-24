@@ -19,7 +19,7 @@ files into JAR files without manually configuring Gradle.
 - Internet connection for downloading build dependencies
 
 ## Developer
-Created by [YOUR NAME].
+Created by ORQZEN.
 
 ## License
 MIT License
